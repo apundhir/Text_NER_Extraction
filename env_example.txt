@@ -1,0 +1,7 @@
+# Hugging Face API Token
+# Get your token from: https://huggingface.co/settings/tokens
+HUGGINGFACE_API_TOKEN=your_api_token_here
+
+# Optional: Model configuration
+MODEL_NAME=Babelscape/wikineural-multilingual-ner
+API_URL=https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner 

@@ -1,0 +1,1 @@
+# Tests package for WikiNEuRal NER API 

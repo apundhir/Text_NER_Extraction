@@ -1,0 +1,344 @@
+2025-06-27 19:46:09,192 - wikineural_ner_api - INFO - Starting WikiNEuRal NER API server
+2025-06-27 19:46:09,193 - wikineural_ner_api - INFO - Host: 0.0.0.0
+2025-06-27 19:46:09,193 - wikineural_ner_api - INFO - Port: 8000
+2025-06-27 19:46:09,193 - wikineural_ner_api - INFO - Log level: INFO
+2025-06-27 19:46:09,401 - wikineural_ner_api - INFO - Starting WikiNEuRal NER API
+2025-06-27 19:46:09,401 - wikineural_ner_api - INFO - Environment: INFO logging level
+2025-06-27 19:46:09,402 - wikineural_ner_api - INFO - Model: Babelscape/wikineural-multilingual-ner
+2025-06-27 19:46:23,961 - wikineural_ner_api - INFO - Request: GET /openapi.json
+2025-06-27 19:46:23,967 - wikineural_ner_api - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.006s
+2025-06-27 19:46:31,328 - wikineural_ner_api - INFO - Request: GET /health
+2025-06-27 19:46:31,329 - wikineural_ner_api - INFO - Response: GET /health - Status: 200 - Duration: 0.001s
+2025-06-27 19:46:31,332 - wikineural_ner_api - INFO - Request: GET /
+2025-06-27 19:46:31,334 - wikineural_ner_api - INFO - Response: GET / - Status: 200 - Duration: 0.001s
+2025-06-27 19:46:31,336 - wikineural_ner_api - INFO - Request: GET /api/v1/supported-languages
+2025-06-27 19:46:31,336 - wikineural_ner_api - INFO - Response: GET /api/v1/supported-languages - Status: 200 - Duration: 0.001s
+2025-06-27 19:46:31,338 - wikineural_ner_api - INFO - Request: POST /api/v1/analyze
+2025-06-27 19:46:35,652 - wikineural_ner_api - INFO - Response: POST /api/v1/analyze - Status: 200 - Duration: 4.314s
+2025-06-27 19:46:35,664 - wikineural_ner_api - INFO - Request: POST /api/v1/analyze/batch
+2025-06-27 19:46:37,705 - wikineural_ner_api - INFO - Response: POST /api/v1/analyze/batch - Status: 200 - Duration: 2.041s
+2025-06-27 19:46:37,712 - wikineural_ner_api - INFO - Request: GET /api/v1/entities/persons
+2025-06-27 19:46:38,627 - wikineural_ner_api - INFO - Response: GET /api/v1/entities/persons - Status: 200 - Duration: 0.915s
+2025-06-27 19:46:38,635 - wikineural_ner_api - INFO - Request: GET /api/v1/entities/locations
+2025-06-27 19:46:39,021 - wikineural_ner_api - INFO - Response: GET /api/v1/entities/locations - Status: 200 - Duration: 0.386s
+2025-06-27 19:46:39,025 - wikineural_ner_api - INFO - Request: GET /api/v1/entities/organizations
+2025-06-27 19:46:39,446 - wikineural_ner_api - INFO - Response: GET /api/v1/entities/organizations - Status: 200 - Duration: 0.421s
+2025-06-27 19:47:06,560 - wikineural_ner_api - INFO - Request: GET /docs
+2025-06-27 19:47:06,562 - wikineural_ner_api - INFO - Response: GET /docs - Status: 200 - Duration: 0.002s
+2025-06-27 19:53:38,735 - wikineural_ner_api - INFO - Request: GET /openapi.json
+2025-06-27 19:53:38,744 - wikineural_ner_api - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.009s
+2025-06-27 19:54:32,221 - wikineural_ner_api - INFO - Shutting down WikiNEuRal NER API
+2025-06-27 19:56:28,903 - text_ner_extraction - INFO - Starting Text NER Extraction API server
+2025-06-27 19:56:28,903 - text_ner_extraction - INFO - Host: 0.0.0.0
+2025-06-27 19:56:28,903 - text_ner_extraction - INFO - Port: 8000
+2025-06-27 19:56:28,904 - text_ner_extraction - INFO - Log level: INFO
+2025-06-27 19:56:29,101 - text_ner_extraction - INFO - NER service initialized with model: Babelscape/wikineural-multilingual-ner
+2025-06-27 19:56:29,107 - text_ner_extraction - INFO - Starting Text NER Extraction API
+2025-06-27 19:56:29,107 - text_ner_extraction - INFO - Environment: INFO logging level
+2025-06-27 19:56:29,107 - text_ner_extraction - INFO - Model: Babelscape/wikineural-multilingual-ner
+2025-06-27 19:56:49,356 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 19:56:49,360 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.004s
+2025-06-27 19:56:54,058 - text_ner_extraction - INFO - Request: GET /health
+2025-06-27 19:56:54,060 - text_ner_extraction - INFO - Response: GET /health - Status: 307 - Duration: 0.001s
+2025-06-27 19:56:54,062 - text_ner_extraction - INFO - Request: GET /health/
+2025-06-27 19:56:54,063 - text_ner_extraction - INFO - Response: GET /health/ - Status: 200 - Duration: 0.001s
+2025-06-27 19:56:54,065 - text_ner_extraction - INFO - Request: GET /
+2025-06-27 19:56:54,065 - text_ner_extraction - INFO - Response: GET / - Status: 200 - Duration: 0.001s
+2025-06-27 19:56:54,067 - text_ner_extraction - INFO - Request: GET /api/v1/supported-languages
+2025-06-27 19:56:54,068 - text_ner_extraction - INFO - Response: GET /api/v1/supported-languages - Status: 200 - Duration: 0.001s
+2025-06-27 19:56:54,070 - text_ner_extraction - INFO - Request: POST /api/v1/analyze
+2025-06-27 19:56:54,071 - text_ner_extraction - INFO - Analyzing text: 'My name is Wolfgang and I live in Berlin. I work a...'
+2025-06-27 19:56:54,071 - text_ner_extraction - ERROR - Error in NER analysis: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,071 - text_ner_extraction - ERROR - Error analyzing text: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,072 - text_ner_extraction - ERROR - HTTP Exception: 500 - Analysis failed: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,072 - text_ner_extraction - INFO - Response: POST /api/v1/analyze - Status: 500 - Duration: 0.002s
+2025-06-27 19:56:54,073 - text_ner_extraction - INFO - Request: POST /api/v1/analyze/batch
+2025-06-27 19:56:54,074 - text_ner_extraction - INFO - Analyzing batch of 3 texts
+2025-06-27 19:56:54,074 - text_ner_extraction - ERROR - Error in NER analysis: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,075 - text_ner_extraction - ERROR - Error in batch NER analysis: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,075 - text_ner_extraction - ERROR - Error analyzing batch: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,075 - text_ner_extraction - ERROR - HTTP Exception: 500 - Batch analysis failed: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,075 - text_ner_extraction - INFO - Response: POST /api/v1/analyze/batch - Status: 500 - Duration: 0.002s
+2025-06-27 19:56:54,077 - text_ner_extraction - INFO - Request: GET /api/v1/entities/persons
+2025-06-27 19:56:54,078 - text_ner_extraction - ERROR - Error in NER analysis: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,078 - text_ner_extraction - ERROR - Error extracting persons: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,078 - text_ner_extraction - ERROR - HTTP Exception: 500 - Failed to extract persons: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,078 - text_ner_extraction - INFO - Response: GET /api/v1/entities/persons - Status: 500 - Duration: 0.001s
+2025-06-27 19:56:54,080 - text_ner_extraction - INFO - Request: GET /api/v1/entities/locations
+2025-06-27 19:56:54,080 - text_ner_extraction - ERROR - Error in NER analysis: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,080 - text_ner_extraction - ERROR - Error extracting locations: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,080 - text_ner_extraction - ERROR - HTTP Exception: 500 - Failed to extract locations: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,081 - text_ner_extraction - INFO - Response: GET /api/v1/entities/locations - Status: 500 - Duration: 0.001s
+2025-06-27 19:56:54,082 - text_ner_extraction - INFO - Request: GET /api/v1/entities/organizations
+2025-06-27 19:56:54,082 - text_ner_extraction - ERROR - Error in NER analysis: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,083 - text_ner_extraction - ERROR - Error extracting organizations: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,083 - text_ner_extraction - ERROR - HTTP Exception: 500 - Failed to extract organizations: InferenceClient.post() got an unexpected keyword argument 'inputs'
+2025-06-27 19:56:54,083 - text_ner_extraction - INFO - Response: GET /api/v1/entities/organizations - Status: 500 - Duration: 0.001s
+2025-06-27 19:57:16,327 - text_ner_extraction - INFO - Shutting down Text NER Extraction API
+2025-06-27 19:58:04,711 - text_ner_extraction - INFO - Starting Text NER Extraction API server
+2025-06-27 19:58:04,712 - text_ner_extraction - INFO - Host: 0.0.0.0
+2025-06-27 19:58:04,712 - text_ner_extraction - INFO - Port: 8000
+2025-06-27 19:58:04,712 - text_ner_extraction - INFO - Log level: INFO
+2025-06-27 19:58:04,912 - text_ner_extraction - INFO - NER service initialized with model: Babelscape/wikineural-multilingual-ner
+2025-06-27 19:58:04,918 - text_ner_extraction - INFO - Starting Text NER Extraction API
+2025-06-27 19:58:04,918 - text_ner_extraction - INFO - Environment: INFO logging level
+2025-06-27 19:58:04,918 - text_ner_extraction - INFO - Model: Babelscape/wikineural-multilingual-ner
+2025-06-27 19:58:26,974 - text_ner_extraction - INFO - Request: GET /health
+2025-06-27 19:58:26,975 - text_ner_extraction - INFO - Response: GET /health - Status: 307 - Duration: 0.001s
+2025-06-27 19:58:26,976 - text_ner_extraction - INFO - Request: GET /health/
+2025-06-27 19:58:26,977 - text_ner_extraction - INFO - Response: GET /health/ - Status: 200 - Duration: 0.000s
+2025-06-27 19:58:26,978 - text_ner_extraction - INFO - Request: GET /
+2025-06-27 19:58:26,979 - text_ner_extraction - INFO - Response: GET / - Status: 200 - Duration: 0.000s
+2025-06-27 19:58:26,980 - text_ner_extraction - INFO - Request: GET /api/v1/supported-languages
+2025-06-27 19:58:26,980 - text_ner_extraction - INFO - Response: GET /api/v1/supported-languages - Status: 200 - Duration: 0.000s
+2025-06-27 19:58:26,981 - text_ner_extraction - INFO - Request: POST /api/v1/analyze
+2025-06-27 19:58:26,982 - text_ner_extraction - INFO - Analyzing text: 'My name is Wolfgang and I live in Berlin. I work a...'
+2025-06-27 19:58:27,988 - text_ner_extraction - ERROR - Error in NER analysis: 401 Client Error. (Request ID: Root=1-685ef7e3-3b2d214b3581dee746cd8ff9;c9d6d323-77c5-402e-b65a-b00f831dcdda)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:27,989 - text_ner_extraction - ERROR - Error analyzing text: 401 Client Error. (Request ID: Root=1-685ef7e3-3b2d214b3581dee746cd8ff9;c9d6d323-77c5-402e-b65a-b00f831dcdda)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:27,990 - text_ner_extraction - ERROR - HTTP Exception: 500 - Analysis failed: 401 Client Error. (Request ID: Root=1-685ef7e3-3b2d214b3581dee746cd8ff9;c9d6d323-77c5-402e-b65a-b00f831dcdda)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:27,991 - text_ner_extraction - INFO - Response: POST /api/v1/analyze - Status: 500 - Duration: 1.009s
+2025-06-27 19:58:27,993 - text_ner_extraction - INFO - Request: POST /api/v1/analyze/batch
+2025-06-27 19:58:27,994 - text_ner_extraction - INFO - Analyzing batch of 3 texts
+2025-06-27 19:58:28,329 - text_ner_extraction - ERROR - Error in NER analysis: 401 Client Error. (Request ID: Root=1-685ef7e4-21160bec6e3ce0c218c4d7c1;cf00e2b0-1030-4932-803e-8399d1ac6083)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:28,331 - text_ner_extraction - ERROR - Error in batch NER analysis: 401 Client Error. (Request ID: Root=1-685ef7e4-21160bec6e3ce0c218c4d7c1;cf00e2b0-1030-4932-803e-8399d1ac6083)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:28,331 - text_ner_extraction - ERROR - Error analyzing batch: 401 Client Error. (Request ID: Root=1-685ef7e4-21160bec6e3ce0c218c4d7c1;cf00e2b0-1030-4932-803e-8399d1ac6083)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:28,331 - text_ner_extraction - ERROR - HTTP Exception: 500 - Batch analysis failed: 401 Client Error. (Request ID: Root=1-685ef7e4-21160bec6e3ce0c218c4d7c1;cf00e2b0-1030-4932-803e-8399d1ac6083)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:28,332 - text_ner_extraction - INFO - Response: POST /api/v1/analyze/batch - Status: 500 - Duration: 0.339s
+2025-06-27 19:58:28,336 - text_ner_extraction - INFO - Request: GET /api/v1/entities/persons
+2025-06-27 19:58:28,784 - text_ner_extraction - ERROR - Error in NER analysis: 401 Client Error. (Request ID: Root=1-685ef7e4-4c99e1a404829e5f075a5546;803c6d2f-835b-4998-a651-b44d467c25a5)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:28,785 - text_ner_extraction - ERROR - Error extracting persons: 401 Client Error. (Request ID: Root=1-685ef7e4-4c99e1a404829e5f075a5546;803c6d2f-835b-4998-a651-b44d467c25a5)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:28,785 - text_ner_extraction - ERROR - HTTP Exception: 500 - Failed to extract persons: 401 Client Error. (Request ID: Root=1-685ef7e4-4c99e1a404829e5f075a5546;803c6d2f-835b-4998-a651-b44d467c25a5)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:28,786 - text_ner_extraction - INFO - Response: GET /api/v1/entities/persons - Status: 500 - Duration: 0.450s
+2025-06-27 19:58:28,794 - text_ner_extraction - INFO - Request: GET /api/v1/entities/locations
+2025-06-27 19:58:29,600 - text_ner_extraction - ERROR - Error in NER analysis: 401 Client Error. (Request ID: Root=1-685ef7e5-2582bf23377fb1155dee895b;e42f4599-d9b8-4297-82bc-161f78bca7e6)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:29,601 - text_ner_extraction - ERROR - Error extracting locations: 401 Client Error. (Request ID: Root=1-685ef7e5-2582bf23377fb1155dee895b;e42f4599-d9b8-4297-82bc-161f78bca7e6)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:29,602 - text_ner_extraction - ERROR - HTTP Exception: 500 - Failed to extract locations: 401 Client Error. (Request ID: Root=1-685ef7e5-2582bf23377fb1155dee895b;e42f4599-d9b8-4297-82bc-161f78bca7e6)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:29,602 - text_ner_extraction - INFO - Response: GET /api/v1/entities/locations - Status: 500 - Duration: 0.809s
+2025-06-27 19:58:29,607 - text_ner_extraction - INFO - Request: GET /api/v1/entities/organizations
+2025-06-27 19:58:29,957 - text_ner_extraction - ERROR - Error in NER analysis: 401 Client Error. (Request ID: Root=1-685ef7e5-5d07f13a70e961244bb59805;efd69a11-dc10-4741-a67b-13c2d66186e6)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:29,959 - text_ner_extraction - ERROR - Error extracting organizations: 401 Client Error. (Request ID: Root=1-685ef7e5-5d07f13a70e961244bb59805;efd69a11-dc10-4741-a67b-13c2d66186e6)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:29,959 - text_ner_extraction - ERROR - HTTP Exception: 500 - Failed to extract organizations: 401 Client Error. (Request ID: Root=1-685ef7e5-5d07f13a70e961244bb59805;efd69a11-dc10-4741-a67b-13c2d66186e6)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:58:29,960 - text_ner_extraction - INFO - Response: GET /api/v1/entities/organizations - Status: 500 - Duration: 0.353s
+2025-06-27 19:58:35,425 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 19:58:35,432 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.008s
+2025-06-27 19:59:12,425 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 19:59:12,426 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.002s
+2025-06-27 19:59:12,505 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 19:59:12,506 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.001s
+2025-06-27 19:59:13,073 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 19:59:13,075 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.002s
+2025-06-27 19:59:13,112 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 19:59:13,113 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.001s
+2025-06-27 19:59:13,250 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 19:59:13,251 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.001s
+2025-06-27 19:59:13,275 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 19:59:13,276 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.001s
+2025-06-27 19:59:13,434 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 19:59:13,435 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.001s
+2025-06-27 19:59:13,459 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 19:59:13,459 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.001s
+2025-06-27 19:59:13,616 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 19:59:13,617 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.001s
+2025-06-27 19:59:13,639 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 19:59:13,640 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.001s
+2025-06-27 19:59:37,620 - text_ner_extraction - INFO - Request: POST /api/v1/analyze
+2025-06-27 19:59:37,622 - text_ner_extraction - INFO - Analyzing text: 'My name is Ajay and you are my brother rohan'
+2025-06-27 19:59:37,980 - text_ner_extraction - ERROR - Error in NER analysis: 401 Client Error. (Request ID: Root=1-685ef829-67f5d4132a64e5541f75f9b7;101d0c45-a423-4c71-b657-c922098dd619)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:59:37,981 - text_ner_extraction - ERROR - Error analyzing text: 401 Client Error. (Request ID: Root=1-685ef829-67f5d4132a64e5541f75f9b7;101d0c45-a423-4c71-b657-c922098dd619)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:59:37,981 - text_ner_extraction - ERROR - HTTP Exception: 500 - Analysis failed: 401 Client Error. (Request ID: Root=1-685ef829-67f5d4132a64e5541f75f9b7;101d0c45-a423-4c71-b657-c922098dd619)
+
+Repository Not Found for url: https://api-inference.huggingface.co/models/Babelscape/wikineural-multilingual-ner.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated.
+Invalid credentials in Authorization header
+2025-06-27 19:59:37,982 - text_ner_extraction - INFO - Response: POST /api/v1/analyze - Status: 500 - Duration: 0.362s
+2025-06-27 20:02:09,896 - text_ner_extraction - INFO - Shutting down Text NER Extraction API
+2025-06-27 20:02:59,261 - text_ner_extraction - INFO - Starting Text NER Extraction API server
+2025-06-27 20:02:59,262 - text_ner_extraction - INFO - Host: 0.0.0.0
+2025-06-27 20:02:59,262 - text_ner_extraction - INFO - Port: 8000
+2025-06-27 20:02:59,262 - text_ner_extraction - INFO - Log level: INFO
+2025-06-27 20:02:59,419 - text_ner_extraction - INFO - NER service initialized with model: Babelscape/wikineural-multilingual-ner
+2025-06-27 20:02:59,426 - text_ner_extraction - INFO - Starting Text NER Extraction API
+2025-06-27 20:02:59,426 - text_ner_extraction - INFO - Environment: INFO logging level
+2025-06-27 20:02:59,426 - text_ner_extraction - INFO - Model: Babelscape/wikineural-multilingual-ner
+2025-06-27 20:03:14,733 - text_ner_extraction - INFO - Request: GET /health
+2025-06-27 20:03:14,734 - text_ner_extraction - INFO - Response: GET /health - Status: 307 - Duration: 0.001s
+2025-06-27 20:03:17,475 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 20:03:17,478 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.003s
+2025-06-27 20:03:17,531 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 20:03:17,538 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.007s
+2025-06-27 20:03:54,678 - text_ner_extraction - INFO - Shutting down Text NER Extraction API
+2025-06-27 20:03:55,554 - text_ner_extraction - INFO - Starting Text NER Extraction API server
+2025-06-27 20:03:55,554 - text_ner_extraction - INFO - Host: 0.0.0.0
+2025-06-27 20:03:55,554 - text_ner_extraction - INFO - Port: 8000
+2025-06-27 20:03:55,554 - text_ner_extraction - INFO - Log level: INFO
+2025-06-27 20:03:55,710 - text_ner_extraction - INFO - NER service initialized with model: Babelscape/wikineural-multilingual-ner
+2025-06-27 20:03:55,716 - text_ner_extraction - INFO - Starting Text NER Extraction API
+2025-06-27 20:03:55,716 - text_ner_extraction - INFO - Environment: INFO logging level
+2025-06-27 20:03:55,716 - text_ner_extraction - INFO - Model: Babelscape/wikineural-multilingual-ner
+2025-06-27 20:04:19,217 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 20:04:19,218 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.001s
+2025-06-27 20:04:19,277 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 20:04:19,285 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.008s
+2025-06-27 20:04:19,984 - text_ner_extraction - INFO - Request: GET /health
+2025-06-27 20:04:19,985 - text_ner_extraction - INFO - Response: GET /health - Status: 307 - Duration: 0.001s
+2025-06-27 20:04:37,862 - text_ner_extraction - INFO - Request: GET /health
+2025-06-27 20:04:37,863 - text_ner_extraction - INFO - Response: GET /health - Status: 307 - Duration: 0.001s
+2025-06-27 20:04:47,245 - text_ner_extraction - INFO - Request: GET /health
+2025-06-27 20:04:47,245 - text_ner_extraction - INFO - Response: GET /health - Status: 307 - Duration: 0.000s
+2025-06-27 20:04:52,370 - text_ner_extraction - INFO - Request: GET /health/
+2025-06-27 20:04:52,371 - text_ner_extraction - INFO - Response: GET /health/ - Status: 200 - Duration: 0.002s
+2025-06-27 20:04:58,001 - text_ner_extraction - INFO - Request: POST /api/v1/analyze
+2025-06-27 20:04:58,003 - text_ner_extraction - INFO - Analyzing text: 'My name is Sarah Jessica Parker but you can call m...'
+2025-06-27 20:05:02,636 - text_ner_extraction - INFO - Found 2 entities in 4.630s
+2025-06-27 20:05:02,639 - text_ner_extraction - INFO - Response: POST /api/v1/analyze - Status: 200 - Duration: 4.638s
+2025-06-27 20:05:21,542 - text_ner_extraction - INFO - Request: GET /health
+2025-06-27 20:05:21,543 - text_ner_extraction - INFO - Response: GET /health - Status: 307 - Duration: 0.002s
+2025-06-27 20:05:21,545 - text_ner_extraction - INFO - Request: GET /health/
+2025-06-27 20:05:21,546 - text_ner_extraction - INFO - Response: GET /health/ - Status: 200 - Duration: 0.001s
+2025-06-27 20:05:21,548 - text_ner_extraction - INFO - Request: GET /
+2025-06-27 20:05:21,548 - text_ner_extraction - INFO - Response: GET / - Status: 200 - Duration: 0.001s
+2025-06-27 20:05:21,551 - text_ner_extraction - INFO - Request: GET /api/v1/supported-languages
+2025-06-27 20:05:21,552 - text_ner_extraction - INFO - Response: GET /api/v1/supported-languages - Status: 200 - Duration: 0.001s
+2025-06-27 20:05:21,554 - text_ner_extraction - INFO - Request: POST /api/v1/analyze
+2025-06-27 20:05:21,555 - text_ner_extraction - INFO - Analyzing text: 'My name is Wolfgang and I live in Berlin. I work a...'
+2025-06-27 20:05:23,007 - text_ner_extraction - INFO - Found 4 entities in 1.450s
+2025-06-27 20:05:23,010 - text_ner_extraction - INFO - Response: POST /api/v1/analyze - Status: 200 - Duration: 1.456s
+2025-06-27 20:05:23,016 - text_ner_extraction - INFO - Request: POST /api/v1/analyze/batch
+2025-06-27 20:05:23,017 - text_ner_extraction - INFO - Analyzing batch of 3 texts
+2025-06-27 20:05:26,180 - text_ner_extraction - INFO - Processed 3 texts in 3.163s
+2025-06-27 20:05:26,181 - text_ner_extraction - INFO - Response: POST /api/v1/analyze/batch - Status: 200 - Duration: 3.166s
+2025-06-27 20:05:26,186 - text_ner_extraction - INFO - Request: GET /api/v1/entities/persons
+2025-06-27 20:05:26,898 - text_ner_extraction - INFO - Response: GET /api/v1/entities/persons - Status: 200 - Duration: 0.712s
+2025-06-27 20:05:26,903 - text_ner_extraction - INFO - Request: GET /api/v1/entities/locations
+2025-06-27 20:05:28,024 - text_ner_extraction - INFO - Response: GET /api/v1/entities/locations - Status: 200 - Duration: 1.122s
+2025-06-27 20:05:28,030 - text_ner_extraction - INFO - Request: GET /api/v1/entities/organizations
+2025-06-27 20:05:28,741 - text_ner_extraction - INFO - Response: GET /api/v1/entities/organizations - Status: 200 - Duration: 0.711s
+2025-06-27 20:05:32,920 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 20:05:32,922 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.002s
+2025-06-27 20:05:32,972 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 20:05:32,975 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.003s
+2025-06-27 20:06:16,486 - text_ner_extraction - INFO - Request: POST /api/v1/analyze
+2025-06-27 20:06:16,488 - text_ner_extraction - INFO - Analyzing text: 'My name is Sarah Jessica Parker but you can call m...'
+2025-06-27 20:06:17,575 - text_ner_extraction - INFO - Found 3 entities in 1.085s
+2025-06-27 20:06:17,577 - text_ner_extraction - INFO - Response: POST /api/v1/analyze - Status: 200 - Duration: 1.091s
+2025-06-27 20:11:19,897 - text_ner_extraction - INFO - Starting Text NER Extraction API server
+2025-06-27 20:11:19,898 - text_ner_extraction - INFO - Host: 0.0.0.0
+2025-06-27 20:11:19,898 - text_ner_extraction - INFO - Port: 8000
+2025-06-27 20:11:19,898 - text_ner_extraction - INFO - Log level: INFO
+2025-06-27 20:11:20,054 - text_ner_extraction - INFO - NER service initialized with model: Babelscape/wikineural-multilingual-ner
+2025-06-27 20:11:20,060 - text_ner_extraction - INFO - Starting Text NER Extraction API
+2025-06-27 20:11:20,060 - text_ner_extraction - INFO - Environment: INFO logging level
+2025-06-27 20:11:20,061 - text_ner_extraction - INFO - Model: Babelscape/wikineural-multilingual-ner
+2025-06-27 20:11:39,076 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 20:11:39,078 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.001s
+2025-06-27 20:11:39,129 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 20:11:39,136 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.007s
+2025-06-27 20:11:39,584 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 20:11:39,586 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.001s
+2025-06-27 20:11:39,640 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 20:11:39,641 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.001s
+2025-06-27 20:11:39,765 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 20:11:39,766 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.000s
+2025-06-27 20:11:39,795 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 20:11:39,796 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.001s
+2025-06-27 20:11:39,931 - text_ner_extraction - INFO - Request: GET /docs
+2025-06-27 20:11:39,932 - text_ner_extraction - INFO - Response: GET /docs - Status: 200 - Duration: 0.001s
+2025-06-27 20:11:39,968 - text_ner_extraction - INFO - Request: GET /openapi.json
+2025-06-27 20:11:39,968 - text_ner_extraction - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.001s
+2025-06-27 20:11:57,718 - text_ner_extraction - INFO - Request: POST /api/v1/analyze
+2025-06-27 20:11:57,719 - text_ner_extraction - INFO - Analyzing text: 'my name is ajay and i am lininh in UAE'
+2025-06-27 20:12:02,056 - text_ner_extraction - INFO - Found 1 entities in 4.334s
+2025-06-27 20:12:02,059 - text_ner_extraction - INFO - Response: POST /api/v1/analyze - Status: 200 - Duration: 4.341s
+2025-06-27 20:12:28,128 - text_ner_extraction - INFO - Request: GET /api/v1/entities/persons
+2025-06-27 20:12:29,489 - text_ner_extraction - INFO - Response: GET /api/v1/entities/persons - Status: 200 - Duration: 1.361s
